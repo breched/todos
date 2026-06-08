@@ -1,0 +1,43 @@
+# OS / editor
+.DS_Store
+.vs/
+.idea/
+*.user
+*.suo
+
+# .NET build output
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+
+# .NET test output
+[Tt]est[Rr]esults/
+*.trx
+coverage*.json
+[Cc]overage/
+
+# SQLite (schema lives in EF migrations, not the binary db)
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Node / Vue build output & caches
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+*.tsbuildinfo
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Env files (keep the committed example)
+.env
+.env.*
+!.env.example
